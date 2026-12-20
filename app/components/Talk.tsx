@@ -15,7 +15,9 @@ export const Talk = ({
   description,
   tags,
   imgUrl,
+  coverPre,
   coverCode,
+  coverPost,
   slidesUrl,
   sourceUrl,
 }: TalkType) => {
@@ -31,15 +33,19 @@ export const Talk = ({
     </div>
   ) : (
     <div className="w-full aspect-video border-2 border-white bg-[#111] flex flex-col justify-center gap-2 px-5">
-      <span className="font-mono text-xs uppercase tracking-wide text-gray-500">
-        {"{{ config("}
-      </span>
+      {coverPre && (
+        <span className="font-mono text-xs uppercase tracking-wide text-gray-500">
+          {coverPre}
+        </span>
+      )}
       <code className="font-mono text-base sm:text-lg text-toska break-all">
         {coverCode}
       </code>
-      <span className="font-mono text-xs uppercase tracking-wide text-gray-500">
-        {") }}"}
-      </span>
+      {coverPost && (
+        <span className="font-mono text-xs uppercase tracking-wide text-gray-500">
+          {coverPost}
+        </span>
+      )}
     </div>
   );
 

@@ -1,6 +1,7 @@
 export type whoAmIDataType = {
   fullName: string;
   profession: string;
-  whoAmI: string;
-  quote: string;
+  headline: string;
+  pitch: string;
+  companies: string[];
 };

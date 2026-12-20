@@ -6,7 +6,7 @@ export const talkList: TalkType[] = [
     event: "Festival & Expo Sains Data Nasional 2026",
     meta: "UIN Raden Intan Lampung · Dec 2026 · 35 min",
     description:
-      "Where data comes from (one online store sent 167 tracking requests in the first minute of a visit), where it lives once it outgrows a laptop, and how a data science student can start a career in data.",
+      "One online store sent 167 tracking requests in a visit's first minute. Where that data goes, and how to start a career in it.",
     tags: ["Big data", "Data pipeline", "Career"],
     imgUrl: "/images/talks/uinril-2026.jpg",
     slidesUrl: "https://thosangs.github.io/uinril-2026/",
@@ -17,7 +17,7 @@ export const talkList: TalkType[] = [
     event: "PyCon ID 2026",
     meta: "BINUS University, Jakarta · Aug 2026 · Lightning talk · 5 min",
     description:
-      "Making the slowest dbt model twice as fast barely moved a nightly pipeline. Ranking models by cumulative cost (their own runtime plus the longest chain feeding them), read straight from manifest.json and run_results.json, points at the critical path instead. The fix was a few small models on that path.",
+      "Making the slowest dbt model twice as fast barely helped. Ranking models by cumulative cost found the real fix: a few small models on the critical path.",
     tags: ["dbt", "Python"],
     imgUrl: "/images/talks/pycon26.jpg",
     slidesUrl: "https://thosangs.github.io/pycon26/",
@@ -31,9 +31,11 @@ export const classList: TalkType[] = [
     event: "PyCon ID 2025",
     meta: "Trilogi University, Jakarta · Dec 2025 · Class + demo repo",
     description:
-      "A class on rebuilding a daily revenue aggregate that rescans its whole history on every run as an incremental dbt model with a sliding window. Each run reprocesses only recent days and still picks up late-arriving orders. The demo runs on dbt and DuckDB in Docker.",
+      "Stop rescanning all of history every run. An incremental dbt model that still catches late orders, demoed on DuckDB.",
     tags: ["dbt", "DuckDB", "Docker"],
+    coverPre: "{{ config(",
     coverCode: "materialized='incremental'",
+    coverPost: ") }}",
     sourceUrl: "https://github.com/thosangs/dbt_incremental_agg",
   },
   {
@@ -41,7 +43,7 @@ export const classList: TalkType[] = [
     event: "Beginner Python class",
     meta: "1 session · 2.5 hours · Bahasa Indonesia",
     description:
-      "A beginner Python class told as one story: Raka, a data analyst at a coffee shop, turns a daily report that took 65 minutes by hand into a script that runs in a second. Comes with Colab notebooks and the final script.",
+      "Python basics as one story: a coffee-shop report that took 65 minutes by hand becomes a one-second script.",
     tags: ["Python", "Colab"],
     imgUrl: "/images/talks/python-lecture.jpg",
     slidesUrl: "https://thosangs.github.io/python_lecture/",
@@ -52,7 +54,7 @@ export const classList: TalkType[] = [
     event: "dibimbing.id",
     meta: "Hands-on class · live coding",
     description:
-      "Pulling data from e-commerce sites with BeautifulSoup, Selenium, XPath and Scrapy, plus API integration, built step by step into a small data pipeline. Managed with uv so the class can code along.",
+      "Scrape e-commerce sites with BeautifulSoup, Selenium and Scrapy, pull from APIs, and turn it into a small pipeline.",
     tags: ["Python", "Scraping", "API"],
     imgUrl: "/images/talks/dibimbing-scraping.jpg",
     slidesUrl: "https://thosangs.github.io/dibimbing_scraping/",
@@ -62,11 +64,32 @@ export const classList: TalkType[] = [
     title: "dbt Core: The Brutalist Blueprint",
     event: "Beginner data engineering class",
     meta: "2.5 hours · instruction + live lab",
-    description:
-      "A hands-on dbt course on Postgres in Docker, going from messy raw SQL to a tested, self-documenting DAG on the Pagila sample database.",
+    description: "From messy raw SQL to a tested, self-documenting dbt DAG on Postgres in Docker.",
     tags: ["dbt", "PostgreSQL", "Docker"],
     imgUrl: "/images/talks/dbt-lecture.jpg",
     slidesUrl: "https://thosangs.github.io/dbt_lecture/",
     sourceUrl: "https://github.com/thosangs/dbt_lecture",
+  },
+  {
+    title: "Spark + Airflow Bootcamp",
+    event: "dibimbing.id Data Engineering Bootcamp",
+    meta: "Docker lab",
+    description:
+      "One Docker setup with Spark, Airflow, Kafka, PostgreSQL, Jupyter and DataHub, ready for class.",
+    tags: ["Spark", "Airflow", "Kafka"],
+    coverPre: "// one docker lab",
+    coverCode: "spark · airflow · kafka",
+    sourceUrl: "https://github.com/thosangs/dibimbing_spark_airflow",
+  },
+  {
+    title: "Advanced SQL",
+    event: "3-day intensive SQL course",
+    meta: "dvdrental dataset · PostgreSQL 17",
+    description:
+      "Window functions, CTEs and subqueries, with SQLPad and pgAdmin in Docker.",
+    tags: ["SQL", "PostgreSQL", "Docker"],
+    coverPre: "-- window functions",
+    coverCode: "OVER (PARTITION BY ...)",
+    sourceUrl: "https://github.com/thosangs/dibimbing_sql",
   },
 ];

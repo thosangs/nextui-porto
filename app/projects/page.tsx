@@ -11,13 +11,14 @@ export const metadata: Metadata = {
 
 export default function Projects() {
   return (
-    <section className="p-4 pb-12 max-w-6xl m-auto overflow-hidden 2xl:overflow-visible">
+    <section className="flex flex-col gap-12">
+      <div className="reveal">
+        <h1 className="text-4xl sm:text-5xl font-bold">Projects</h1>
+        <p className="text-gray-300 text-lg mt-3">All live. Click through.</p>
+      </div>
       <div className="flex flex-col gap-14">
         {ProjectList.map((project: ProjectType) => (
-          <Project
-            key={`project-item-${project.title}`}
-            {...project}
-          />
+          <Project key={`project-item-${project.title}`} {...project} />
         ))}
       </div>
     </section>

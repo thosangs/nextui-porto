@@ -5,7 +5,9 @@ export type TalkType = {
   description: string;
   tags: string[];
   imgUrl?: string;
+  coverPre?: string;
   coverCode?: string;
+  coverPost?: string;
   slidesUrl?: string;
   sourceUrl?: string;
 };

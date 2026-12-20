@@ -4,10 +4,10 @@ export const experienceList: experienceType[] = [
 	{
 		career: "Data Analytics Engineer",
 		company: "Insight Timer",
-		years: "August 2024 - Present",
-		location: "Sydney, New South Wales, Australia",
+		years: "Aug 2024 – now",
+		location: "Sydney, Australia",
 		description:
-			"Optimizing the BigQuery data warehouse by implementing proper table design with partitioning and clustering, streamlining redundant and duplicate data models, and enhancing the dbt platform by applying best practices.",
+			"Tuning the BigQuery warehouse (partitioning, clustering) and cutting duplicate dbt models.",
 		svg: (
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -30,12 +30,12 @@ export const experienceList: experienceType[] = [
 		),
 	},
 	{
-		career: "Mentor & Curriculum Developer (Data Engineering)",
+		career: "Mentor & Curriculum Developer",
 		company: "dibimbing.id",
-		years: "February 2023 - Present",
-		location: "Jakarta Metropolitan Area",
+		years: "Feb 2023 – now",
+		location: "Jakarta",
 		description:
-			"Empowering & aspiring students by providing comprehensive training and developing engaging curriculum modules. Specialized in Apache Spark, web scraping, cloud technologies, data governance & policy, and nurturing data engineering career paths.",
+			"Teaching and writing the data engineering curriculum: Spark, scraping, cloud, data governance.",
 		svg: (
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -59,10 +59,10 @@ export const experienceList: experienceType[] = [
 	{
 		career: "Senior Data Engineer",
 		company: "ZEALS",
-		years: "October 2023 - June 2024",
+		years: "Oct 2023 – Jun 2024",
 		location: "Tokyo, Japan",
 		description:
-			"Architecting event-driven data lakehouse, optimizing recommendations, and improving customer retention and conversion rates using insights from hundreds of streaming sources.",
+			"Event-driven lakehouse over hundreds of streaming sources, used to improve recommendations, retention and conversion.",
 		svg: (
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -86,10 +86,10 @@ export const experienceList: experienceType[] = [
 	{
 		career: "Sr. Assoc. Data Engineer",
 		company: "eFishery",
-		years: "December 2022 - October 2023",
-		location: "Bandung, West Java, Indonesia",
+		years: "Dec 2022 – Oct 2023",
+		location: "Bandung",
 		description:
-			"Building modern high-quality data pipelines, data warehouses, and analytics platforms to support aquaculture farmers across Indonesia with sound data governance practices.",
+			"Pipelines, warehouse and analytics for aquaculture farmers across Indonesia.",
 		svg: (
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -112,10 +112,10 @@ export const experienceList: experienceType[] = [
 	{
 		career: "Data Engineer",
 		company: "Bukalapak",
-		years: "October 2021 - December 2022",
-		location: "Jakarta Metropolitan Area",
+		years: "Oct 2021 – Dec 2022",
+		location: "Jakarta",
 		description:
-			"Collaborating with teammates to build, deploy, and monitor scalable data pipelines and applications handling billions of rows of data.",
+			"Scalable pipelines handling billions of rows.",
 		svg: (
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -139,41 +139,12 @@ export const experienceList: experienceType[] = [
 		),
 	},
 	{
-		career: "Data Engineer",
+		career: "Data Engineer · Web Developer · Statistics Staff",
 		company: "BPS – Statistics Indonesia",
-		years: "January 2021 - October 2021",
-		location: "Jakarta, Indonesia",
+		years: "Jan 2017 – Oct 2021",
+		location: "Central Kalimantan & Jakarta",
 		description:
-			"Processing big data using Python, MySQL, NoSQL, and applying machine learning models with Pandas, Scikit-Learn, and TensorFlow.",
-		svg: (
-			<svg
-				xmlns="http://www.w3.org/2000/svg"
-				className="hidden lg:block icon icon-tabler icon-tabler-timeline absolute top-0 -right-7"
-				width="200"
-				height="200"
-				viewBox="0 0 24 24"
-				strokeWidth="2"
-				stroke="#232323"
-				fill="none"
-				strokeLinecap="round"
-				strokeLinejoin="round"
-			>
-				<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-				<circle cx="6" cy="12" r="3"></circle>
-				<circle cx="18" cy="6" r="3"></circle>
-				<circle cx="18" cy="18" r="3"></circle>
-				<line x1="8.7" y1="10.7" x2="15.3" y2="7.3"></line>
-				<line x1="8.7" y1="13.3" x2="15.3" y2="16.7"></line>
-			</svg>
-		),
-	},
-	{
-		career: "Fullstack Web Developer & Official Statistic Dissemination Staff",
-		company: "BPS – Statistics Indonesia",
-		years: "October 2018 - January 2021",
-		location: "Palangkaraya, Central Kalimantan, Indonesia",
-		description:
-			"Developing web solutions to disseminate data to the public through web, publications, and infographics using Laravel, Vue, MySQL, and Docker.",
+			"Started on official survey data, then built the public data websites (Laravel, Vue), then big data and ML in Python.",
 		svg: (
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -193,35 +164,6 @@ export const experienceList: experienceType[] = [
 				<line x1="3.6" y1="15" x2="20.4" y2="15"></line>
 				<path d="M12 3a18 18 0 0 0 0 18"></path>
 				<path d="M12 3a18 18 0 0 1 0 18"></path>
-			</svg>
-		),
-	},
-	{
-		career: "Official Statistic Processing and Integration Staff",
-		company: "BPS – Statistics Indonesia",
-		years: "January 2017 - September 2018",
-		location: "Katingan, Central Kalimantan, Indonesia",
-		description:
-			"Collecting, processing, and disseminating official survey data to the public and local governments for development purposes.",
-		svg: (
-			<svg
-				xmlns="http://www.w3.org/2000/svg"
-				className="hidden lg:block icon icon-tabler icon-tabler-timeline absolute top-0 -right-7"
-				width="200"
-				height="200"
-				viewBox="0 0 24 24"
-				strokeWidth="2"
-				stroke="#232323"
-				fill="none"
-				strokeLinecap="round"
-				strokeLinejoin="round"
-			>
-				<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
-				<path d="M4 16l6 -7l5 5l5 -6"></path>
-				<path d="M15 14m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
-				<path d="M10 9m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
-				<path d="M4 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
-				<path d="M20 8m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path>
 			</svg>
 		),
 	},

@@ -82,10 +82,6 @@ export const Form = () => {
 
 	return (
 		<form className="flex flex-col gap-4" onSubmit={(e) => handleSubmit(e)}>
-			<h2 className="text-3xl font-bold">Let&apos;s Get in Touch</h2>
-			<p className="text-lg text-gray-400">
-				Fill out the form below to send me an email
-			</p>
 			<Input
 				id="name"
 				type="text"
@@ -118,7 +114,9 @@ export const Form = () => {
 				onChange={(e) => setMessage(e.target.value)}
 				errorMessage={isInvalidMessage && "Message can't be empty :)"}
 			/>
-			<Button type="submit">Send Message</Button>
+			<Button type="submit" radius="none" className="bg-toska text-black font-bold">
+				Send
+			</Button>
 
 			<Toaster theme="dark" />
 		</form>

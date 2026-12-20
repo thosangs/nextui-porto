@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 	metadataBase: new URL("https://tukangdata.com"),
 	title: "Tukang Data — Fullstack Web & Data Engineer",
 	description:
-		"Thosan Girisona (Seceng) — a data handyman who also builds the web. Data platforms, pipelines, dashboards, and fast websites. Data? Let's go. Web? Full gas.",
+		"Thosan Girisona (Seceng), fullstack web & data engineer. Data platforms, pipelines, dashboards and fast websites.",
 };
 
 export default function RootLayout({

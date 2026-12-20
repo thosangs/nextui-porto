@@ -82,8 +82,8 @@ main .chip-brutal {
   color: var(--toska);
 }
 
-/* Link accent */
-main a:hover {
+/* Link accent (not on toska-filled buttons, where it would hide the label) */
+main a:not(.bg-toska):hover {
   color: var(--toska);
 }
 
