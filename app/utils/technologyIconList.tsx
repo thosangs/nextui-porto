@@ -34,6 +34,9 @@ import {
   LookerSVG,
   GoogleSheetsSVG,
   AppsScriptSVG,
+  TensorflowSVG,
+  ArgoSVG,
+  StripeSVG,
 } from "../components/ui/icons";
 
 let color: string = "#9ca3af";
@@ -55,6 +58,7 @@ export const techonologyIconList: iconType[] = [
   { name: "MySQL", icon: <MysqlSVG color={color} size={s} /> },
   { name: "MongoDB", icon: <MongoDBSVG color={color} size={s} /> },
   { name: "Cloudflare", icon: <CloudflareSVG color={color} size={s} /> },
+  { name: "Stripe", icon: <StripeSVG color={color} size={s} /> },
 
   // Data / Cloud / Tooling
   { name: "Google Cloud (GCP)", icon: <GcpSVG color={color} size={s} /> },
@@ -69,11 +73,13 @@ export const techonologyIconList: iconType[] = [
   { name: "Apache Kafka", icon: <KafkaSVG color={color} size={s} /> },
   { name: "Python", icon: <PythonSVG color={color} size={s} /> },
   { name: "pandas", icon: <PandasSVG color={color} size={s} /> },
+  { name: "TensorFlow", icon: <TensorflowSVG color={color} size={s} /> },
   { name: "Scala", icon: <ScalaSVG color={color} size={s} /> },
   { name: "SQL", icon: <SqlSVG color={color} size={s} /> },
   { name: "PostgreSQL", icon: <PostgreSVG color={color} size={s} /> },
   { name: "Jupyter", icon: <JupyterSVG color={color} size={s} /> },
   { name: "Docker", icon: <DockerSVG color={color} size={s} /> },
+  { name: "Argo CD", icon: <ArgoSVG color={color} size={s} /> },
   { name: "Git", icon: <GitSVG color={color} size={s} /> },
   { name: "Google Sheets", icon: <GoogleSheetsSVG color={color} size={s} /> },
   { name: "Apps Script", icon: <AppsScriptSVG color={color} size={s} /> },

@@ -6,12 +6,12 @@ export const serviceList: serviceType[] = [
     description: "GCP or AWS, ingestion to warehouse. dbt, Spark, Airflow.",
   },
   {
-    service: "Web apps",
-    description: "Fast Next.js sites and dashboards, wired to your API or spreadsheet.",
+    service: "ML & AI",
+    description: "TensorFlow models, embeddings, AI translation.",
   },
   {
-    service: "Dashboards & maps",
-    description: "Data people can read and act on.",
+    service: "Web apps",
+    description: "Fast Next.js sites, dashboards and maps, wired to your API or spreadsheet.",
   },
   {
     service: "Mentoring",

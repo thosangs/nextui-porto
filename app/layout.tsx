@@ -8,9 +8,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
 	metadataBase: new URL("https://tukangdata.com"),
-	title: "Tukang Data — Fullstack Web & Data Engineer",
+	title: "Tukang Data — Data & ML Engineer",
 	description:
-		"Thosan Girisona (Seceng), fullstack web & data engineer. Data platforms, pipelines, dashboards and fast websites.",
+		"Thosan Girisona (Seceng), data & ML engineer who also builds the web. Data platforms, ML models, dashboards and fast websites.",
 };
 
 export default function RootLayout({

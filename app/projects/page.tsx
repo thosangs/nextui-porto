@@ -14,7 +14,7 @@ export default function Projects() {
     <section className="flex flex-col gap-12">
       <div className="reveal">
         <h1 className="text-4xl sm:text-5xl font-bold">Projects</h1>
-        <p className="text-gray-300 text-lg mt-3">All live. Click through.</p>
+        <p className="text-gray-300 text-lg mt-3">Newest first. All live, click through.</p>
       </div>
       <div className="flex flex-col gap-14">
         {ProjectList.map((project: ProjectType) => (

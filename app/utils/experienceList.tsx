@@ -2,12 +2,12 @@ import { experienceType } from "../types";
 
 export const experienceList: experienceType[] = [
 	{
-		career: "Data Analytics Engineer",
+		career: "Data & ML Engineer",
 		company: "Insight Timer",
 		years: "Aug 2024 – now",
 		location: "Sydney, Australia",
 		description:
-			"Tuning the BigQuery warehouse (partitioning, clustering) and cutting duplicate dbt models.",
+			"TensorFlow models on TensorStore, embeddings in LanceDB, AI translation, Stripe integration and dbt. Deployed with Argo CD.",
 		svg: (
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
