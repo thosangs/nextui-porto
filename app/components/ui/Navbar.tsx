@@ -15,12 +15,16 @@ const routes: routeProps[] = [
     url: "/",
   },
   {
-    label: "Experiences",
+    label: "Work",
     url: "/experiences",
   },
   {
     label: "Projects",
     url: "/projects",
+  },
+  {
+    label: "Talks",
+    url: "/talks",
   },
   {
     label: "Contact",
@@ -42,7 +46,8 @@ export const NavbarSection = () => {
           "flex",
           "justify-center",
           "w-auto",
-          "px-2",
+          "px-1",
+          "sm:px-2",
         ],
 
         item: [
@@ -68,11 +73,11 @@ export const NavbarSection = () => {
       }}
       isBlurred
     >
-      <NavbarContent className=" sm:flex gap-4" justify="center">
+      <NavbarContent className="gap-0.5 sm:gap-4" justify="center">
         {routes.map((section: routeProps) => (
           <NavbarItem key={section.url} isActive={pathname === section.url}>
             <Link
-              className="px-3 py-1.5 rounded-lg"
+              className="px-2 sm:px-3 py-1.5 rounded-lg"
               color="foreground"
               href={section.url}
             >

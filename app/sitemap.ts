@@ -17,6 +17,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 			priority: 0.8,
 		},
 		{
+			url: "https://tukangdata.com/talks",
+			lastModified: new Date(),
+			changeFrequency: "monthly",
+			priority: 0.8,
+		},
+		{
 			url: "https://tukangdata.com/experiences",
 			lastModified: new Date(),
 			changeFrequency: "daily",
