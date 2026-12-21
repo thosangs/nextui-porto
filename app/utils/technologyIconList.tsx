@@ -32,7 +32,6 @@ import {
   NodejsSVG,
   MetabaseSVG,
   LookerSVG,
-  GoogleSheetsSVG,
   AppsScriptSVG,
   TensorflowSVG,
   ArgoSVG,
@@ -81,6 +80,5 @@ export const techonologyIconList: iconType[] = [
   { name: "Docker", icon: <DockerSVG color={color} size={s} /> },
   { name: "Argo CD", icon: <ArgoSVG color={color} size={s} /> },
   { name: "Git", icon: <GitSVG color={color} size={s} /> },
-  { name: "Google Sheets", icon: <GoogleSheetsSVG color={color} size={s} /> },
   { name: "Apps Script", icon: <AppsScriptSVG color={color} size={s} /> },
 ];
